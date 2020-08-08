@@ -1,0 +1,3 @@
+1. gradle.properties pluginVersion をインクリメントするコミットの作成
+1. CHANGELOG.mdのUNRELEASEより下の行を更新する。
+1. realese機能を使って1でインクリメントしたversionをeditをクリックしRealeseに変更する
